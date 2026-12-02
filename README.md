@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AquaPure – Water Purifier E-Commerce (Califnco Round 1)
 
 Customer + Dealer mobile app (Expo / React Native) with a live admin panel (Next.js on Vercel), backed by Firebase Auth and Firestore.
@@ -88,3 +89,6 @@ firebase deploy --only firestore:rules --project <your-project-id>
 
 - Secrets (`.env.local`, service-account JSON) are not committed; they are set as Vercel environment variables.
 - Razorpay is used in test mode only (card `4111 1111 1111 1111`).
+=======
+# aquapure-ecommerce
+>>>>>>> e64adc7df14db57cdb8a5490fe5c193980611f3b
